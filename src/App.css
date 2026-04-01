@@ -88,3 +88,53 @@ nav {
   gap: 18px;
   align-items: center;
 }
+
+.coin-detail-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #1c1f2b;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.coin-detail-page h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.images {
+  display: block;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+}
+
+.coin-summary {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.coin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+}
+
+.coin-table th,
+.coin-table td {
+  border: 1px solid #3a3f55;
+  padding: 12px;
+  text-align: left;
+}
+
+.coin-table th {
+  width: 35%;
+  background: #2a3042;
+}
+
+.coin-table td {
+  background: #222738;
+}
