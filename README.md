@@ -1,6 +1,10 @@
 Brian Ribeiro
 
 
+GIF Walkthrough:
+
+![Project demo](Lab-6-Gif-Walkthrough.gif)
+
 - [x]In main.jsx, import BrowserRouter, Route, and Routes from react-router.
 - [x]We'll use BrowserRouter, Routes, and Route to set up our first route. Replace the existing JSX with:
 - [x]We'll use BrowserRouter, Routes, and Route to set up our first route. Replace the existing JSX with:
@@ -36,3 +40,11 @@ Stretch Features:
 - [x]We also need to add a function statement so if our component unmounts, the rest of the API calls abort. At the end of the useEffect() hook, below the call to getCoinPrice(), call the abort() function on the AbortController:
 - [x]Modify the getCoinPrice() function to put the current code inside of a try block.
 - [x]After the try block, place a catch(error) block. Here is what our catch block will look like:
+
+What I've done:
+
+Created links within the coin names, added a description along with a table describing details.
+Added a 404 alert, and a char displaying pricing over history.
+
+What I've leared: I've learned how to incorperate extra pages within my web pages,
+everyday I'm getting closer and closer to a seemingly professional application.
