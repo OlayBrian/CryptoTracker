@@ -7,20 +7,29 @@ const CoinInfo = ({ image, name, symbol, isSearching }) => {
   const [price, setPrice] = useState(null);
 
   useEffect(() => {
-    if (!isSearching) {
-      setPrice(null);
-      return;
-    }
+    const controller = new AbortController();
 
-    async function getCoinPrice() {
-      const priceCall = await fetch(
-        `https://min-api.cryptocompare.com/data/price?fsym=${symbol}&tsyms=USD&api_key=${API_KEY}`,
-      );
-      const json = await priceCall.json();
-      setPrice(json);
-    }
-    getCoinPrice().catch(console.error);
-  }, [symbol, isSearching]);
+    const getCoinPrice = async () => {
+      try {
+        const response = await fetch(
+          `https://min-api.cryptocompare.com/data/price?fsym=${symbol}&tsyms=USD&api_key=` +
+            API_KEY,
+          { signal: controller.signal },
+        );
+        const json = await response.json();
+        setPrice(json);
+      } catch (error) {
+        if (error.name === "AbortError") {
+          // It's ok, don't do anything
+        } else {
+          console.error(error);
+        }
+      }
+    };
+
+    getCoinPrice();
+    return () => controller.abort();
+  }, [symbol]);
 
   return (
     <li className="main-list">

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router";
+import CoinChart from "./CoinChart";
 
 const API_KEY = import.meta.env.VITE_APP_API_KEY;
 
@@ -106,6 +107,7 @@ function CoinDetails() {
           </tr>
         </tbody>
       </table>
+      <CoinChart symbol={symbol} market={coinNumbers?.MARKET} />
     </div>
   );
 }
