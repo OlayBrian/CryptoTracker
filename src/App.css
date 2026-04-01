@@ -1,0 +1,76 @@
+body {
+  background-color: black;
+}
+
+.app-title {
+  color: white;
+}
+
+.icons {
+  padding-right: 10px;
+  width: 30px;
+  height: 30px;
+}
+
+.ul {
+  list-style: none;
+  margin: 25px 50px 75px 30px;
+}
+
+li.main-list {
+  padding: 25px;
+  border-bottom: solid 3px white;
+  font-size: larger;
+}
+
+.whole-page {
+  padding: 50px;
+  text-align: center;
+  background: black;
+  color: white;
+}
+
+.tab {
+  display: inline-block;
+  margin-left: 75px;
+}
+
+.sideNav {
+  height: 100%;
+  width: 25%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  background-color: #232323;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 10px;
+  padding-right: 10px;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sideNav h1 {
+  color: white;
+}
+
+.side-list {
+  list-style: none;
+  padding: 0;
+}
+
+.news-article {
+  padding: 10px 0;
+  border-bottom: 1px solid #444;
+}
+
+.news-article a {
+  color: white;
+  line-height: 1.4;
+}
+
+.sideNav h3 {
+  margin-bottom: 25px;
+}
